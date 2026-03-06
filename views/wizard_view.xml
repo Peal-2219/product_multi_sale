@@ -1,0 +1,33 @@
+<odoo>
+
+    <record id="multi_product_wizard_form" model="ir.ui.view">
+        <field name="name">multi.product.wizard.form</field>
+        <field name="model">multi.product.wizard</field>
+
+        <field name="arch" type="xml">
+
+            <form string="Create Sale Order">
+
+                <group>
+                    <field name="partner_id"/>
+                    <field name="product_ids" widget="many2many_tags"/>
+                    <field name="quantity"/>
+                </group>
+
+                <footer>
+
+                    <button name="action_create_sale_order"
+                            type="object"
+                            string="Confirm"
+                            class="btn-primary"/>
+
+                    <button string="Cancel" special="cancel"/>
+
+                </footer>
+
+            </form>
+
+        </field>
+    </record>
+
+</odoo>
